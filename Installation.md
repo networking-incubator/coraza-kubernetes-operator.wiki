@@ -24,10 +24,10 @@ To deploy your local development version instead, see
 
 ### Install with Helm
 
-TODO
+TODO (see [#20](https://github.com/networking-incubator/coraza-kubernetes-operator/issues/20))
 
 ### Install via OperatorHub
 
-[TODO]
+TODO (see [#22](https://github.com/networking-incubator/coraza-kubernetes-operator/issues/22))
 
 [TODO]:https://github.com/redhat-openshift-ecosystem/community-operators-prod
