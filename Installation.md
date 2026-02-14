@@ -10,7 +10,7 @@ Then, choose one of the following installation methods.
 > build, see [DEVELOPMENT.md] instead.
 
 [Sail Operator]:https://github.com/istio-ecosystem/sail-operator/
-[DEVELOPMENT.MD]:DEVELOPMENT.md
+[DEVELOPMENT.MD]:https://github.com/networking-incubator/coraza-kubernetes-operator/blob/main/DEVELOPMENT.md
 
 ### Install with Kustomize
 
