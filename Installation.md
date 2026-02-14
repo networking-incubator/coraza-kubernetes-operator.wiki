@@ -2,11 +2,15 @@
 
 Make sure you've deployed your supported platform to the cluster (e.g. Istio).
 
-Then, choose one of the following installation methods.
-
 > **Note**: For deploying Istio, we recommend the [Sail Operator].
 
+Then, choose one of the following installation methods.
+
+> **Note**: If you're looking to install a local development
+> build, see [DEVELOPMENT.md] instead.
+
 [Sail Operator]:https://github.com/istio-ecosystem/sail-operator/
+[DEVELOPMENT.MD]:DEVELOPMENT.md
 
 ### Install with Kustomize
 
@@ -18,9 +22,6 @@ kubectl apply -f https://github.com/networking-incubator/coraza-kubernetes-opera
 ```
 
 Check to make sure the operator starts properly in the `coraza-system` namespace.
-
-To deploy your local development version instead, see
-[DEVELOPMENT.md](DEVELOPMENT.md).
 
 ### Install with Helm
 
