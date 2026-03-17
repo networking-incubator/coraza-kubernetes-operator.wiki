@@ -1,5 +1,3 @@
-# Guides
-
 Practical walkthroughs for key Coraza Kubernetes Operator (CKO) workflows.
 
 ## Contents
