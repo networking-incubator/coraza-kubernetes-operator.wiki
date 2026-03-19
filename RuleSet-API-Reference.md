@@ -1,5 +1,3 @@
-# RuleSet API Reference
-
 > **Note**: documentation generated with `crd-gen-docs`
 
 ## Packages
