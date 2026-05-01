@@ -69,11 +69,6 @@ helm upgrade --install coraza-kubernetes-operator \
 
 ## Installation on OpenShift from OperatorHub
 
-TODO: incomplete, this does not work yet. We still need the following to be resolved:
-
-- <https://github.com/networking-incubator/coraza-kubernetes-operator/issues/175>
-- <https://github.com/networking-incubator/coraza-kubernetes-operator/issues/22>
-
 ### Prerequisites
 
 - OpenShift Container Platform v4.20+
